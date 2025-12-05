@@ -1,0 +1,39 @@
+/* ===================================
+   INTERACTIVE PARTICLE BACKGROUND
+   Full-screen canvas with physics
+   =================================== */
+
+#particleCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 100;
+    pointer-events: none;
+    display: block;
+    mix-blend-mode: screen;
+    opacity: 0.6;
+}
+
+/* Light theme particles - softer appearance */
+body.light-theme #particleCanvas {
+    mix-blend-mode: multiply;
+    opacity: 0.35;
+}
+
+/* Ensure canvas fills entire viewport including overflow */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+/* Canvas should be behind all content */
+.container {
+    position: relative;
+    z-index: 1;
+}

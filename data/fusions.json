@@ -1,0 +1,886 @@
+[
+    {
+        "a": "proton",
+        "b": "neutron",
+        "result": "nucleus",
+        "description": "Strong nuclear force binds nucleons"
+    },
+    {
+        "a": "proton",
+        "b": "electron",
+        "result": "H",
+        "description": "Hydrogen atom: 1 proton + 1 electron"
+    },
+    {
+        "a": "nucleus",
+        "b": "electron",
+        "result": "H",
+        "description": "Nucleus captures electron to form atom"
+    },
+    {
+        "a": "H",
+        "b": "H",
+        "result": "He",
+        "description": "Nuclear fusion: 2H → He (stellar process)"
+    },
+    {
+        "a": "proton",
+        "b": "proton",
+        "result": "He",
+        "description": "Proton-proton chain in stars"
+    },
+    {
+        "a": "photon",
+        "b": "photon",
+        "result": "energy",
+        "description": "Light carries electromagnetic energy"
+    },
+    {
+        "a": "He",
+        "b": "He",
+        "result": "C",
+        "description": "Triple-alpha process: 3He → C (in stars)"
+    },
+    {
+        "a": "nucleus",
+        "b": "nucleus",
+        "result": "C",
+        "description": "Stellar nucleosynthesis creates Carbon"
+    },
+    {
+        "a": "C",
+        "b": "proton",
+        "result": "N",
+        "description": "CNO cycle: C captures proton → N"
+    },
+    {
+        "a": "He",
+        "b": "C",
+        "result": "O",
+        "description": "Alpha capture: C + He → O (in stars)"
+    },
+    {
+        "a": "He",
+        "b": "N",
+        "result": "O",
+        "description": "Alpha process: N + He → O"
+    },
+    {
+        "a": "He",
+        "b": "O",
+        "result": "Ne",
+        "description": "Neon production via alpha capture"
+    },
+    {
+        "a": "C",
+        "b": "C",
+        "result": "Na",
+        "description": "Carbon fusion produces Sodium"
+    },
+    {
+        "a": "O",
+        "b": "O",
+        "result": "Si",
+        "description": "Oxygen fusion creates Silicon"
+    },
+    {
+        "a": "Si",
+        "b": "energy",
+        "result": "Fe",
+        "description": "Silicon burning → Iron (end of fusion)"
+    },
+    {
+        "a": "nucleus",
+        "b": "energy",
+        "result": "Fe",
+        "description": "Iron: most stable nucleus"
+    },
+    {
+        "a": "O",
+        "b": "Ne",
+        "result": "S",
+        "description": "Sulfur from neon-oxygen fusion"
+    },
+    {
+        "a": "Si",
+        "b": "He",
+        "result": "S",
+        "description": "Silicon + helium → Sulfur"
+    },
+    {
+        "a": "Na",
+        "b": "electron",
+        "result": "Na",
+        "description": "Sodium atom formation"
+    },
+    {
+        "a": "Si",
+        "b": "H",
+        "result": "Cl",
+        "description": "Silicon + hydrogen → Chlorine (stellar process)"
+    },
+    {
+        "a": "Na",
+        "b": "O",
+        "result": "Cl",
+        "description": "Sodium-oxygen burning → Chlorine"
+    },
+    {
+        "a": "H",
+        "b": "O",
+        "result": "H2O",
+        "description": "Covalent bonding: 2H + O → H₂O"
+    },
+
+    {
+        "a": "C",
+        "b": "O",
+        "result": "CO2",
+        "description": "Combustion: C + O₂ → CO₂"
+    },
+    {
+        "a": "C",
+        "b": "O2",
+        "result": "CO2",
+        "description": "Carbon dioxide from oxidation"
+    },
+    {
+        "a": "O",
+        "b": "O",
+        "result": "O2",
+        "description": "Diatomic oxygen molecule (O₂)"
+    },
+    {
+        "a": "N",
+        "b": "H",
+        "result": "NH3",
+        "description": "Haber process: N₂ + 3H₂ → 2NH₃"
+    },
+    {
+        "a": "C",
+        "b": "H",
+        "result": "CH4",
+        "description": "Methane: simplest hydrocarbon"
+    },
+    {
+        "a": "Na",
+        "b": "Cl",
+        "result": "NaCl",
+        "description": "Ionic bond: Na⁺ + Cl⁻ → NaCl"
+    },
+    {
+        "a": "S",
+        "b": "O",
+        "result": "H2SO4",
+        "description": "Sulfur + oxygen → sulfuric acid precursor"
+    },
+    {
+        "a": "S",
+        "b": "H2O",
+        "result": "H2SO4",
+        "description": "Sulfur trioxide + water → H₂SO₄"
+    },
+    {
+        "a": "H",
+        "b": "S",
+        "result": "H2SO4",
+        "description": "Hydrogen sulfide oxidation pathway"
+    },
+    {
+        "a": "H",
+        "b": "Cl",
+        "result": "NaCl",
+        "description": "Hydrogen chloride (alternative ionic path)"
+    },
+    {
+        "a": "Si",
+        "b": "O",
+        "result": "rock",
+        "description": "Silicate minerals: Earth's crust"
+    },
+    {
+        "a": "Si",
+        "b": "O2",
+        "result": "glass",
+        "description": "SiO₂: quartz/glass structure"
+    },
+    {
+        "a": "Fe",
+        "b": "C",
+        "result": "metal",
+        "description": "Steel alloy: Fe + C"
+    },
+    {
+        "a": "Fe",
+        "b": "O",
+        "result": "rock",
+        "description": "Iron oxide (rust/mineral)"
+    },
+    {
+        "a": "metal",
+        "b": "metal",
+        "result": "metal",
+        "description": "Metallic alloy formation"
+    },
+    {
+        "a": "H2O",
+        "b": "CO2",
+        "result": "glucose",
+        "description": "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆"
+    },
+    {
+        "a": "H2O",
+        "b": "energy",
+        "result": "O2",
+        "description": "Photolysis: light splits water"
+    },
+    {
+        "a": "CO2",
+        "b": "photon",
+        "result": "glucose",
+        "description": "Light energy drives carbon fixation"
+    },
+    {
+        "a": "C",
+        "b": "H2O",
+        "result": "glucose",
+        "description": "Carbon + water → sugar (simplified)"
+    },
+    {
+        "a": "NH3",
+        "b": "C",
+        "result": "amino_acid",
+        "description": "Nitrogen + carbon backbone = amino acid"
+    },
+    {
+        "a": "N",
+        "b": "glucose",
+        "result": "amino_acid",
+        "description": "Nitrogen assimilation into organic molecule"
+    },
+    {
+        "a": "NH3",
+        "b": "glucose",
+        "result": "amino_acid",
+        "description": "Ammonia provides NH₂ group"
+    },
+    {
+        "a": "C",
+        "b": "H",
+        "result": "lipid",
+        "description": "Fatty acid: hydrocarbon chain"
+    },
+    {
+        "a": "CH4",
+        "b": "O2",
+        "result": "lipid",
+        "description": "Long-chain hydrocarbons = fats"
+    },
+    {
+        "a": "glucose",
+        "b": "glucose",
+        "result": "lipid",
+        "description": "Lipogenesis: sugar → fat storage"
+    },
+    {
+        "a": "C",
+        "b": "N",
+        "result": "chlorophyll",
+        "description": "Porphyrin ring with Mg center"
+    },
+    {
+        "a": "photon",
+        "b": "metal",
+        "result": "chlorophyll",
+        "description": "Magnesium-containing light receptor"
+    },
+    {
+        "a": "amino_acid",
+        "b": "metal",
+        "result": "enzyme",
+        "description": "Metalloenzyme: protein + cofactor"
+    },
+    {
+        "a": "protein",
+        "b": "metal",
+        "result": "enzyme",
+        "description": "Catalytic protein with metal center"
+    },
+    {
+        "a": "amino_acid",
+        "b": "energy",
+        "result": "enzyme",
+        "description": "Folded protein becomes catalyst"
+    },
+    {
+        "a": "glucose",
+        "b": "O2",
+        "result": "atp",
+        "description": "Cellular respiration: C₆H₁₂O₆ → ATP"
+    },
+    {
+        "a": "energy",
+        "b": "glucose",
+        "result": "atp",
+        "description": "ATP: energy currency molecule"
+    },
+    {
+        "a": "photon",
+        "b": "H2O",
+        "result": "atp",
+        "description": "Photophosphorylation creates ATP"
+    },
+    {
+        "a": "amino_acid",
+        "b": "amino_acid",
+        "result": "protein",
+        "description": "Peptide bond: amino acids polymerize"
+    },
+    {
+        "a": "amino_acid",
+        "b": "ribosome",
+        "result": "protein",
+        "description": "Ribosome translates mRNA → protein"
+    },
+    {
+        "a": "amino_acid",
+        "b": "dna",
+        "result": "protein",
+        "description": "DNA codes for protein sequence"
+    },
+    {
+        "a": "glucose",
+        "b": "N",
+        "result": "dna",
+        "description": "Deoxyribose sugar + nitrogen base"
+    },
+    {
+        "a": "amino_acid",
+        "b": "glucose",
+        "result": "dna",
+        "description": "Nucleotide building blocks"
+    },
+    {
+        "a": "protein",
+        "b": "glucose",
+        "result": "dna",
+        "description": "Nucleic acid components"
+    },
+    {
+        "a": "energy",
+        "b": "glucose",
+        "result": "dna",
+        "description": "ATP-powered DNA synthesis"
+    },
+    {
+        "a": "lipid",
+        "b": "lipid",
+        "result": "cell_membrane",
+        "description": "Phospholipid bilayer forms membrane"
+    },
+    {
+        "a": "protein",
+        "b": "lipid",
+        "result": "cell_membrane",
+        "description": "Membrane proteins in lipid bilayer"
+    },
+    {
+        "a": "atp",
+        "b": "protein",
+        "result": "mitochondria",
+        "description": "ATP synthase in mitochondrial membrane"
+    },
+    {
+        "a": "O2",
+        "b": "glucose",
+        "result": "mitochondria",
+        "description": "Aerobic respiration organelle"
+    },
+    {
+        "a": "atp",
+        "b": "cell_membrane",
+        "result": "mitochondria",
+        "description": "Double membrane with ATP production"
+    },
+    {
+        "a": "chlorophyll",
+        "b": "cell_membrane",
+        "result": "chloroplast",
+        "description": "Thylakoid membrane with chlorophyll"
+    },
+    {
+        "a": "CO2",
+        "b": "chlorophyll",
+        "result": "chloroplast",
+        "description": "Photosynthetic organelle"
+    },
+    {
+        "a": "photon",
+        "b": "cell_membrane",
+        "result": "chloroplast",
+        "description": "Light-capturing organelle"
+    },
+    {
+        "a": "protein",
+        "b": "amino_acid",
+        "result": "ribosome",
+        "description": "rRNA + proteins = ribosome"
+    },
+    {
+        "a": "dna",
+        "b": "amino_acid",
+        "result": "ribosome",
+        "description": "RNA-protein complex"
+    },
+    {
+        "a": "dna",
+        "b": "protein",
+        "result": "nucleus_cell",
+        "description": "Nuclear envelope surrounds DNA"
+    },
+    {
+        "a": "dna",
+        "b": "cell_membrane",
+        "result": "nucleus_cell",
+        "description": "Nuclear membrane protects genome"
+    },
+    {
+        "a": "ribosome",
+        "b": "dna",
+        "result": "nucleus_cell",
+        "description": "Nucleus contains DNA and ribosomes"
+    },
+    {
+        "a": "cell_membrane",
+        "b": "dna",
+        "result": "cell",
+        "description": "Minimal cell: membrane + genetic material"
+    },
+    {
+        "a": "nucleus_cell",
+        "b": "cell_membrane",
+        "result": "cell",
+        "description": "Eukaryotic cell with nucleus"
+    },
+    {
+        "a": "mitochondria",
+        "b": "cell_membrane",
+        "result": "cell",
+        "description": "Cell with energy-producing organelle"
+    },
+    {
+        "a": "ribosome",
+        "b": "cell_membrane",
+        "result": "cell",
+        "description": "Cell with protein synthesis capability"
+    },
+    {
+        "a": "protein",
+        "b": "dna",
+        "result": "cell",
+        "description": "Central dogma: DNA → protein in cell"
+    },
+    {
+        "a": "dna",
+        "b": "H2O",
+        "result": "bacteria",
+        "description": "Prokaryotic cell: simple structure"
+    },
+    {
+        "a": "cell",
+        "b": "H2O",
+        "result": "bacteria",
+        "description": "Single-celled organism in water"
+    },
+    {
+        "a": "cell_membrane",
+        "b": "glucose",
+        "result": "bacteria",
+        "description": "Metabolically active microbe"
+    },
+    {
+        "a": "ribosome",
+        "b": "dna",
+        "result": "bacteria",
+        "description": "Bacteria: DNA + ribosomes only"
+    },
+    {
+        "a": "cell",
+        "b": "chloroplast",
+        "result": "plant_cell",
+        "description": "Plant cell with chloroplasts"
+    },
+    {
+        "a": "chlorophyll",
+        "b": "cell",
+        "result": "plant_cell",
+        "description": "Photosynthetic cell"
+    },
+    {
+        "a": "nucleus_cell",
+        "b": "chloroplast",
+        "result": "plant_cell",
+        "description": "Eukaryotic plant cell"
+    },
+    {
+        "a": "mitochondria",
+        "b": "chloroplast",
+        "result": "plant_cell",
+        "description": "Plant cell: both organelles present"
+    },
+    {
+        "a": "plant_cell",
+        "b": "H2O",
+        "result": "algae",
+        "description": "Simple aquatic photosynthetic organism"
+    },
+    {
+        "a": "bacteria",
+        "b": "chlorophyll",
+        "result": "algae",
+        "description": "Cyanobacteria evolved to algae"
+    },
+    {
+        "a": "chloroplast",
+        "b": "H2O",
+        "result": "algae",
+        "description": "Algae: photosynthesis in water"
+    },
+    {
+        "a": "cell",
+        "b": "cell",
+        "result": "organism",
+        "description": "Multicellular organism formation"
+    },
+    {
+        "a": "bacteria",
+        "b": "bacteria",
+        "result": "organism",
+        "description": "Colonial bacteria form organism"
+    },
+    {
+        "a": "nucleus_cell",
+        "b": "nucleus_cell",
+        "result": "organism",
+        "description": "Multicellular eukaryotic life"
+    },
+    {
+        "a": "algae",
+        "b": "algae",
+        "result": "plant",
+        "description": "Multicellular algae → land plants"
+    },
+    {
+        "a": "plant_cell",
+        "b": "plant_cell",
+        "result": "plant",
+        "description": "Plant tissue from multiple cells"
+    },
+    {
+        "a": "chloroplast",
+        "b": "organism",
+        "result": "plant",
+        "description": "Photosynthetic multicellular organism"
+    },
+    {
+        "a": "algae",
+        "b": "rock",
+        "result": "plant",
+        "description": "Evolution from aquatic to terrestrial"
+    },
+    {
+        "a": "cell",
+        "b": "mitochondria",
+        "result": "animal",
+        "description": "Heterotrophic cell with mitochondria"
+    },
+    {
+        "a": "organism",
+        "b": "O2",
+        "result": "animal",
+        "description": "Aerobic organism (requires oxygen)"
+    },
+    {
+        "a": "mitochondria",
+        "b": "organism",
+        "result": "animal",
+        "description": "Motile organism with energy needs"
+    },
+    {
+        "a": "nucleus_cell",
+        "b": "mitochondria",
+        "result": "animal",
+        "description": "Eukaryotic animal cell"
+    },
+    {
+        "a": "animal",
+        "b": "nucleus_cell",
+        "result": "human",
+        "description": "Complex nervous system evolution"
+    },
+    {
+        "a": "organism",
+        "b": "protein",
+        "result": "human",
+        "description": "Advanced protein complexity"
+    },
+    {
+        "a": "animal",
+        "b": "plant",
+        "result": "human",
+        "description": "Omnivore at top of food chain"
+    },
+    {
+        "a": "consciousness",
+        "b": "animal",
+        "result": "human",
+        "description": "Self-aware organism"
+    },
+    {
+        "a": "plant",
+        "b": "animal",
+        "result": "ecosystem",
+        "description": "Food web: producers + consumers"
+    },
+    {
+        "a": "organism",
+        "b": "H2O",
+        "result": "ecosystem",
+        "description": "Life requires water habitat"
+    },
+    {
+        "a": "bacteria",
+        "b": "algae",
+        "result": "ecosystem",
+        "description": "Microbial ecosystem"
+    },
+    {
+        "a": "plant",
+        "b": "rock",
+        "result": "ecosystem",
+        "description": "Terrestrial ecosystem formation"
+    },
+    {
+        "a": "dna",
+        "b": "organism",
+        "result": "consciousness",
+        "description": "Complex neural networks emerge"
+    },
+    {
+        "a": "protein",
+        "b": "organism",
+        "result": "consciousness",
+        "description": "Brain: protein-based computation"
+    },
+    {
+        "a": "energy",
+        "b": "animal",
+        "result": "consciousness",
+        "description": "High energy budget for brain"
+    },
+    {
+        "a": "nucleus_cell",
+        "b": "organism",
+        "result": "consciousness",
+        "description": "Neural cell specialization"
+    },
+    {
+        "a": "human",
+        "b": "human",
+        "result": "civilization",
+        "description": "Social cooperation creates society"
+    },
+    {
+        "a": "consciousness",
+        "b": "organism",
+        "result": "civilization",
+        "description": "Cultural knowledge transmission"
+    },
+    {
+        "a": "human",
+        "b": "plant",
+        "result": "civilization",
+        "description": "Agriculture enables civilization"
+    },
+    {
+        "a": "ecosystem",
+        "b": "human",
+        "result": "civilization",
+        "description": "Human modification of environment"
+    },
+    {
+        "a": "human",
+        "b": "metal",
+        "result": "technology",
+        "description": "Tool-making: metallurgy"
+    },
+    {
+        "a": "consciousness",
+        "b": "metal",
+        "result": "technology",
+        "description": "Intelligence applied to materials"
+    },
+    {
+        "a": "energy",
+        "b": "metal",
+        "result": "technology",
+        "description": "Energy harnessing machines"
+    },
+    {
+        "a": "glass",
+        "b": "human",
+        "result": "technology",
+        "description": "Optics and information technology"
+    },
+    {
+        "a": "Si",
+        "b": "metal",
+        "result": "technology",
+        "description": "Silicon-based electronics"
+    },
+    {
+        "a": "technology",
+        "b": "consciousness",
+        "result": "science",
+        "description": "Scientific method: systematic inquiry"
+    },
+    {
+        "a": "civilization",
+        "b": "photon",
+        "result": "science",
+        "description": "Observation and experimentation"
+    },
+    {
+        "a": "human",
+        "b": "energy",
+        "result": "science",
+        "description": "Understanding natural laws"
+    },
+    {
+        "a": "technology",
+        "b": "dna",
+        "result": "science",
+        "description": "Biotechnology and genetics"
+    },
+    {
+        "a": "science",
+        "b": "technology",
+        "result": "universe",
+        "description": "Understanding cosmos through science"
+    },
+    {
+        "a": "consciousness",
+        "b": "energy",
+        "result": "universe",
+        "description": "Consciousness comprehending existence"
+    },
+    {
+        "a": "photon",
+        "b": "civilization",
+        "result": "universe",
+        "description": "Light reveals cosmic structure"
+    },
+    {
+        "a": "science",
+        "b": "energy",
+        "result": "universe",
+        "description": "Mass-energy equivalence (E=mc²)"
+    },
+    {
+        "a": "ecosystem",
+        "b": "civilization",
+        "result": "universe",
+        "description": "Life's place in cosmic scale"
+    },
+    {
+        "a": "neutron",
+        "b": "neutron",
+        "result": "nucleus",
+        "description": "Multiple neutrons form nucleus core"
+    },
+    {
+        "a": "He",
+        "b": "energy",
+        "result": "C",
+        "description": "Helium burning in stars"
+    },
+    {
+        "a": "C",
+        "b": "energy",
+        "result": "N",
+        "description": "Carbon-nitrogen conversion in stars"
+    },
+    {
+        "a": "N",
+        "b": "energy",
+        "result": "O",
+        "description": "Nitrogen burning produces oxygen"
+    },
+
+    {
+        "a": "C",
+        "b": "N",
+        "result": "amino_acid",
+        "description": "C-N bond: basis of amino acids"
+    },
+    {
+        "a": "lipid",
+        "b": "H2O",
+        "result": "cell_membrane",
+        "description": "Lipids form bilayer in water"
+    },
+    {
+        "a": "atp",
+        "b": "dna",
+        "result": "cell",
+        "description": "Energy + information = life"
+    },
+    {
+        "a": "enzyme",
+        "b": "glucose",
+        "result": "atp",
+        "description": "Enzymatic energy production"
+    },
+    {
+        "a": "chloroplast",
+        "b": "photon",
+        "result": "glucose",
+        "description": "Photosynthesis produces glucose"
+    },
+    {
+        "a": "mitochondria",
+        "b": "glucose",
+        "result": "atp",
+        "description": "Mitochondrial ATP synthesis"
+    },
+    {
+        "a": "bacteria",
+        "b": "energy",
+        "result": "organism",
+        "description": "Energy drives evolution"
+    },
+    {
+        "a": "plant",
+        "b": "photon",
+        "result": "glucose",
+        "description": "Plants produce sugar from light"
+    },
+    {
+        "a": "animal",
+        "b": "glucose",
+        "result": "atp",
+        "description": "Animals metabolize glucose to ATP"
+    },
+    {
+        "a": "human",
+        "b": "rock",
+        "result": "technology",
+        "description": "Stone tools: first technology"
+    },
+    {
+        "a": "civilization",
+        "b": "energy",
+        "result": "technology",
+        "description": "Energy drives technological advance"
+    }
+]

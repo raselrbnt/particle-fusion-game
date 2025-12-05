@@ -1,0 +1,434 @@
+[
+    {
+        "id": "proton",
+        "name": "Proton",
+        "icon": "assets/icons/proton.png",
+        "iconFallback": "⚛️",
+        "description": "Positive charged particle",
+        "tier": 1
+    },
+    {
+        "id": "electron",
+        "name": "Electron",
+        "icon": "assets/icons/electron.png",
+        "iconFallback": "⚡",
+        "description": "Negative charged particle",
+        "tier": 1
+    },
+    {
+        "id": "neutron",
+        "name": "Neutron",
+        "icon": "assets/icons/neutron.png",
+        "iconFallback": "⚪",
+        "description": "Neutral particle",
+        "tier": 1
+    },
+    {
+        "id": "energy",
+        "name": "Energy",
+        "icon": "assets/icons/energy.png",
+        "iconFallback": "✨",
+        "description": "Pure energy",
+        "tier": 1
+    },
+    {
+        "id": "photon",
+        "name": "Photon",
+        "icon": "assets/icons/photon.png",
+        "iconFallback": "💡",
+        "description": "Light particle",
+        "tier": 1
+    },
+    {
+        "id": "nucleus",
+        "name": "Nucleus",
+        "icon": "assets/icons/nucleus.png",
+        "iconFallback": "🔵",
+        "description": "Core of an atom",
+        "tier": 2
+    },
+    {
+        "id": "H",
+        "name": "Hydrogen",
+        "icon": "assets/icons/H.png",
+        "iconFallback": "🅷",
+        "description": "Simplest element (H)",
+        "tier": 2
+    },
+    {
+        "id": "He",
+        "name": "Helium",
+        "icon": "assets/icons/He.png",
+        "iconFallback": "🎈",
+        "description": "Noble gas (He)",
+        "tier": 2
+    },
+    {
+        "id": "C",
+        "name": "Carbon",
+        "icon": "assets/icons/C.png",
+        "iconFallback": "⬛",
+        "description": "Building block of life (C)",
+        "tier": 2
+    },
+    {
+        "id": "N",
+        "name": "Nitrogen",
+        "icon": "assets/icons/N.png",
+        "iconFallback": "🅽",
+        "description": "Essential for proteins (N)",
+        "tier": 2
+    },
+    {
+        "id": "O",
+        "name": "Oxygen",
+        "icon": "assets/icons/O.png",
+        "iconFallback": "🅾️",
+        "description": "Life-giving element (O)",
+        "tier": 2
+    },
+    {
+        "id": "Ne",
+        "name": "Neon",
+        "icon": "assets/icons/Ne.png",
+        "iconFallback": "🔴",
+        "description": "Noble gas (Ne)",
+        "tier": 2
+    },
+    {
+        "id": "Na",
+        "name": "Sodium",
+        "icon": "assets/icons/Na.png",
+        "iconFallback": "🧂",
+        "description": "Reactive metal (Na)",
+        "tier": 2
+    },
+    {
+        "id": "Fe",
+        "name": "Iron",
+        "icon": "assets/icons/Fe.png",
+        "iconFallback": "🔩",
+        "description": "Magnetic metal (Fe)",
+        "tier": 2
+    },
+    {
+        "id": "Si",
+        "name": "Silicon",
+        "icon": "assets/icons/Si.png",
+        "iconFallback": "💎",
+        "description": "Tech element (Si)",
+        "tier": 2
+    },
+    {
+        "id": "Cl",
+        "name": "Chlorine",
+        "icon": "assets/icons/Cl.png",
+        "iconFallback": "☣️",
+        "description": "Reactive gas (Cl)",
+        "tier": 2
+    },
+    {
+        "id": "S",
+        "name": "Sulfur",
+        "icon": "assets/icons/S.png",
+        "iconFallback": "🟡",
+        "description": "Yellow element (S)",
+        "tier": 2
+    },
+    {
+        "id": "H2O",
+        "name": "Water",
+        "icon": "assets/icons/H2O.png",
+        "iconFallback": "💧",
+        "description": "Essential for life (H₂O)",
+        "tier": 3
+    },
+    {
+        "id": "CO2",
+        "name": "Carbon Dioxide",
+        "icon": "assets/icons/CO2.png",
+        "iconFallback": "💨",
+        "description": "Gas used in photosynthesis (CO₂)",
+        "tier": 3
+    },
+    {
+        "id": "O2",
+        "name": "Oxygen Gas",
+        "icon": "assets/icons/O2.png",
+        "iconFallback": "🌬️",
+        "description": "Breathable oxygen (O₂)",
+        "tier": 3
+    },
+    {
+        "id": "NH3",
+        "name": "Ammonia",
+        "icon": "assets/icons/NH3.png",
+        "iconFallback": "☁️",
+        "description": "Nitrogen compound (NH₃)",
+        "tier": 3
+    },
+    {
+        "id": "CH4",
+        "name": "Methane",
+        "icon": "assets/icons/CH4.png",
+        "iconFallback": "🔥",
+        "description": "Simple organic molecule (CH₄)",
+        "tier": 3
+    },
+    {
+        "id": "NaCl",
+        "name": "Salt",
+        "icon": "assets/icons/NaCl.png",
+        "iconFallback": "🧂",
+        "description": "Table salt (NaCl)",
+        "tier": 3
+    },
+    {
+        "id": "H2SO4",
+        "name": "Acid",
+        "icon": "assets/icons/H2SO4.png",
+        "iconFallback": "🧪",
+        "description": "Sulfuric acid",
+        "tier": 3
+    },
+    {
+        "id": "rock",
+        "name": "Rock",
+        "icon": "assets/icons/rock.png",
+        "iconFallback": "🪨",
+        "description": "Solid mineral compound",
+        "tier": 3
+    },
+    {
+        "id": "metal",
+        "name": "Metal",
+        "icon": "assets/icons/metal.png",
+        "iconFallback": "⚙️",
+        "description": "Metallic compound",
+        "tier": 3
+    },
+    {
+        "id": "glass",
+        "name": "Glass",
+        "icon": "assets/icons/glass.png",
+        "iconFallback": "🔷",
+        "description": "Silicon dioxide (SiO₂)",
+        "tier": 3
+    },
+    {
+        "id": "glucose",
+        "name": "Glucose",
+        "icon": "assets/icons/glucose.png",
+        "iconFallback": "🍬",
+        "description": "Energy molecule (C₆H₁₂O₆)",
+        "tier": 4
+    },
+    {
+        "id": "amino_acid",
+        "name": "Amino Acid",
+        "icon": "assets/icons/amino_acid.png",
+        "iconFallback": "🧬",
+        "description": "Protein building block",
+        "tier": 4
+    },
+    {
+        "id": "lipid",
+        "name": "Lipid",
+        "icon": "assets/icons/lipid.png",
+        "iconFallback": "🥜",
+        "description": "Fat molecule",
+        "tier": 4
+    },
+    {
+        "id": "chlorophyll",
+        "name": "Chlorophyll",
+        "icon": "assets/icons/chlorophyll.png",
+        "iconFallback": "🍃",
+        "description": "Green pigment for photosynthesis",
+        "tier": 4
+    },
+    {
+        "id": "enzyme",
+        "name": "Enzyme",
+        "icon": "assets/icons/enzyme.png",
+        "iconFallback": "⚗️",
+        "description": "Biological catalyst",
+        "tier": 4
+    },
+    {
+        "id": "atp",
+        "name": "ATP",
+        "icon": "assets/icons/atp.png",
+        "iconFallback": "⚡",
+        "description": "Energy currency of cells",
+        "tier": 4
+    },
+    {
+        "id": "protein",
+        "name": "Protein",
+        "icon": "assets/icons/protein.png",
+        "iconFallback": "🥩",
+        "description": "Complex biomolecule",
+        "tier": 5
+    },
+    {
+        "id": "dna",
+        "name": "DNA",
+        "icon": "assets/icons/dna.png",
+        "iconFallback": "🧬",
+        "description": "Genetic material",
+        "tier": 5
+    },
+    {
+        "id": "cell_membrane",
+        "name": "Cell Membrane",
+        "icon": "assets/icons/cell_membrane.png",
+        "iconFallback": "🫧",
+        "description": "Cell boundary",
+        "tier": 5
+    },
+    {
+        "id": "mitochondria",
+        "name": "Mitochondria",
+        "icon": "assets/icons/mitochondria.png",
+        "iconFallback": "⚡",
+        "description": "Powerhouse of cell",
+        "tier": 5
+    },
+    {
+        "id": "chloroplast",
+        "name": "Chloroplast",
+        "icon": "assets/icons/chloroplast.png",
+        "iconFallback": "🌿",
+        "description": "Photosynthesis organelle",
+        "tier": 5
+    },
+    {
+        "id": "ribosome",
+        "name": "Ribosome",
+        "icon": "assets/icons/ribosome.png",
+        "iconFallback": "🏭",
+        "description": "Protein factory",
+        "tier": 5
+    },
+    {
+        "id": "nucleus_cell",
+        "name": "Cell Nucleus",
+        "icon": "assets/icons/nucleus_cell.png",
+        "iconFallback": "🔵",
+        "description": "DNA storage center",
+        "tier": 5
+    },
+    {
+        "id": "cell",
+        "name": "Cell",
+        "icon": "assets/icons/cell.png",
+        "iconFallback": "🦠",
+        "description": "Basic unit of life",
+        "tier": 6
+    },
+    {
+        "id": "bacteria",
+        "name": "Bacteria",
+        "icon": "assets/icons/bacteria.png",
+        "iconFallback": "🦠",
+        "description": "Single-celled organism",
+        "tier": 6
+    },
+    {
+        "id": "plant_cell",
+        "name": "Plant Cell",
+        "icon": "assets/icons/plant_cell.png",
+        "iconFallback": "🌱",
+        "description": "Cell with chloroplast",
+        "tier": 6
+    },
+    {
+        "id": "algae",
+        "name": "Algae",
+        "icon": "assets/icons/algae.png",
+        "iconFallback": "🦠",
+        "description": "Simple photosynthetic organism",
+        "tier": 7
+    },
+    {
+        "id": "organism",
+        "name": "Organism",
+        "icon": "assets/icons/organism.png",
+        "iconFallback": "🐛",
+        "description": "Living being",
+        "tier": 7
+    },
+    {
+        "id": "plant",
+        "name": "Plant",
+        "icon": "assets/icons/plant.png",
+        "iconFallback": "🌿",
+        "description": "Multicellular photosynthetic life",
+        "tier": 7
+    },
+    {
+        "id": "animal",
+        "name": "Animal",
+        "icon": "assets/icons/animal.png",
+        "iconFallback": "🐾",
+        "description": "Multicellular mobile life",
+        "tier": 7
+    },
+    {
+        "id": "human",
+        "name": "Human",
+        "icon": "assets/icons/human.png",
+        "iconFallback": "👤",
+        "description": "Intelligent organism",
+        "tier": 8
+    },
+    {
+        "id": "ecosystem",
+        "name": "Ecosystem",
+        "icon": "assets/icons/ecosystem.png",
+        "iconFallback": "🌍",
+        "description": "Interacting organisms and environment",
+        "tier": 8
+    },
+    {
+        "id": "consciousness",
+        "name": "Consciousness",
+        "icon": "assets/icons/consciousness.png",
+        "iconFallback": "🧠",
+        "description": "Awareness and thought",
+        "tier": 8
+    },
+    {
+        "id": "civilization",
+        "name": "Civilization",
+        "icon": "assets/icons/civilization.png",
+        "iconFallback": "🏛️",
+        "description": "Human society and culture",
+        "tier": 9
+    },
+    {
+        "id": "technology",
+        "name": "Technology",
+        "icon": "assets/icons/technology.png",
+        "iconFallback": "🔬",
+        "description": "Applied science",
+        "tier": 9
+    },
+    {
+        "id": "science",
+        "name": "Science",
+        "icon": "assets/icons/science.png",
+        "iconFallback": "🔭",
+        "description": "Systematic knowledge",
+        "tier": 9
+    },
+    {
+        "id": "universe",
+        "name": "Universe",
+        "icon": "assets/icons/universe.png",
+        "iconFallback": "🌌",
+        "description": "All of existence",
+        "tier": 10
+    }
+]

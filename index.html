@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Particle Fusion - Science Evolution Game</title>
+        <link rel="stylesheet" href="css/particles.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <!-- Interactive Particle Background -->
+        <canvas id="particleCanvas"></canvas>
+
+        <div class="container">
+            <!-- Header -->
+            <header class="header">
+                <h1 class="title">
+                    <span class="title-icon">⚛️</span>
+                    Particle Fusion
+                    <span class="subtitle">Science Evolution Game</span>
+                </h1>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Elements</span>
+                        <span class="stat-value" id="discoveryCount"
+                            >3 / 25</span
+                        >
+                    </div>
+                </div>
+            </header>
+
+            <!-- Main Game Area -->
+            <div class="game-container">
+                <!-- Inventory Sidebar -->
+                <aside class="inventory-sidebar">
+                    <div class="inventory-content" id="inventory">
+                        <!-- Items will be dynamically added here -->
+                    </div>
+                </aside>
+
+                <!-- Fusion Canvas Workspace -->
+                <main class="fusion-workspace" id="fusionCanvas">
+                    <!-- Draggable items akan muncul di sini -->
+                </main>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>🧬 Drag elements onto each other to combine</p>
+            </footer>
+
+            <!-- Floating Action Buttons -->
+            <div class="fab-container">
+                <button
+                    class="fab-button"
+                    id="saveProgressBtn"
+                    title="Save Game"
+                >
+                    💾
+                </button>
+                <button
+                    class="fab-button"
+                    id="loadProgressBtn"
+                    title="Load Game"
+                >
+                    📂
+                </button>
+                <button
+                    class="fab-button"
+                    id="clearCanvasBtn"
+                    title="Clear Canvas"
+                >
+                    🗑️
+                </button>
+                <button
+                    class="fab-button"
+                    id="themeToggleBtn"
+                    title="Toggle Theme"
+                >
+                    🌙
+                </button>
+            </div>
+
+            <!-- Save/Load Modal -->
+            <div id="saveLoadModal" class="modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>💾 Save & Load Progress</h2>
+                        <button class="modal-close" id="closeModal">✕</button>
+                    </div>
+                    <div class="modal-body">
+                        <!-- Save Section -->
+                        <div class="save-section">
+                            <h3>💾 Save Current Progress</h3>
+                            <div class="save-input-group">
+                                <input
+                                    type="text"
+                                    id="saveName"
+                                    placeholder="Enter save name (e.g., Progress 1)"
+                                    maxlength="30"
+                                />
+                                <button id="saveNewBtn" class="btn-primary">
+                                    Save
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Load Section -->
+                        <div class="load-section">
+                            <h3>📂 Load Saved Progress</h3>
+                            <div id="savesList" class="saves-list">
+                                <!-- Save slots will be dynamically added here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scripts -->
+        <script src="js/api-service.js"></script>
+        <script src="js/particles.js"></script>
+        <script src="js/game.js"></script>
+    </body>
+</html>
