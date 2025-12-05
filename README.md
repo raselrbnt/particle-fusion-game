@@ -1,10 +1,113 @@
 # 🧬 Particle Fusion - Science Evolution Game
 
-Sebuah web game edukasi sains interaktif yang terinspirasi dari Infinite Craft (neal.fun). Kombinasikan partikel → atom → molekul → biomolekul → sel → organisme!
+> Interactive science education game inspired by Infinite Craft. Combine particles to create atoms, molecules, and evolve all the way to the universe!
 
-![Game Preview](preview.png)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-blue.svg)](https://www.mysql.com/)
 
-## 🎮 Fitur Utama
+## 🎮 About The Project
+
+Particle Fusion Game adalah web-based educational game yang mengajarkan konsep fisika dan kimia melalui gameplay interaktif. Pemain menggabungkan partikel dasar (proton, electron, neutron) untuk menciptakan atom, molekul, dan struktur kompleks hingga akhirnya membentuk universe!
+
+**🌟 Key Features:**
+- 🔬 **54 Scientific Items** - Dari partikel subatomik hingga biomolekul
+- ⚡ **147+ Fusion Recipes** - Kombinasi yang scientifically accurate
+- 💾 **Manual Save/Load System** - Simpan progress dengan nama custom
+- 🗄️ **MySQL Backend** - Persistent storage dengan localStorage fallback
+- 🎨 **Dual Theme** - Dark & Light mode
+- ✨ **Particle Animations** - Interactive Canvas API effects
+- 📱 **Responsive Design** - Works on desktop & mobile
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Web browser modern (Chrome, Firefox, Edge)
+- Node.js v14+ (untuk backend - opsional)
+- MySQL 5.7+ (untuk backend - opsional)
+
+### Option 1: Frontend Only (No Backend)
+```bash
+# Clone repository
+git clone https://github.com/yourusername/particle-fusion-game.git
+cd particle-fusion-game
+
+# Buka index.html di browser
+# Atau gunakan local server
+python -m http.server 8000
+# Akses: http://localhost:8000
+```
+
+**Mode ini menggunakan localStorage untuk save/load**
+
+### Option 2: Full Stack (With Backend)
+```bash
+# 1. Clone repository
+git clone https://github.com/yourusername/particle-fusion-game.git
+cd particle-fusion-game
+
+# 2. Setup Backend
+cd backend
+npm install
+
+# 3. Setup Database
+# Buat database MySQL bernama 'particle_fusion'
+# Import schema dari backend/database/schema.sql
+
+# 4. Configure Environment
+copy .env.example .env
+# Edit .env dengan kredensial MySQL Anda
+
+# 5. Start Backend Server
+npm start
+# Backend berjalan di http://localhost:3000
+
+# 6. Start Frontend (terminal baru)
+cd ..
+python -m http.server 8000
+# Akses: http://localhost:8000
+```
+
+**Mode ini menggunakan MySQL untuk persistent saves**
+
+📖 **Detail setup ada di:** [`docs/SETUP.md`](docs/SETUP.md)
+
+## 🎯 How to Play
+
+1. **Start Game** - 5 partikel dasar muncul di panel kiri (Proton, Electron, Neutron, Energy, Photon)
+2. **Click Item** - Klik item di inventory untuk spawn ke canvas
+3. **Drag & Drop** - Drag item ke atas item lain untuk fusion
+4. **Discover** - Temukan item baru dari kombinasi yang tepat
+5. **Save Progress** - Klik 💾 untuk save dengan nama custom
+6. **Load Progress** - Klik 📂 untuk load save sebelumnya
+
+### Controls
+- **Click item** di inventory - Spawn ke canvas posisi random
+- **Drag item** di canvas - Pindahkan posisi
+- **Drag item ke item lain** - Fusion/kombinasi
+- **💾 Save button** - Buka modal untuk save dengan nama
+- **📂 Load button** - Buka modal untuk load saves
+- **🗑️ Clear Canvas** - Hapus semua item di canvas
+- **🌙 Theme Toggle** - Ganti dark/light mode
+
+### Discovery Examples
+- Proton + Neutron = **Nucleus**
+- Nucleus + Electron = **Hydrogen (H)**
+- H + O = **Water (H₂O)**
+- C + O = **Carbon Dioxide (CO₂)**
+- Water + CO₂ = **Glucose** 🍬
+
+## 💾 Save/Load System
+
+**🔵 Fresh Start:**
+- Setiap buka game, mulai dengan 5 starter items
+- Progress tidak auto-load
+
+**💾 Save:** Klik 💾 → Input nama → Save
+
+**📂 Load:** Klik 📂 → Pilih save → Load
+
+## 🎮 Features
 
 -   **Infinite Craft Style Mechanics** - Drag item ke item lain untuk fusion
 -   **54 Items** dari partikel hingga universe (10 tiers)
@@ -20,36 +123,6 @@ Sebuah web game edukasi sains interaktif yang terinspirasi dari Infinite Craft (
 -   **Discovery Tracking** untuk progress monitoring
 -   **Icon System** dengan emoji fallback
 
-## 🚀 Quick Start
-
-### 🎯 Full Stack Mode (dengan Backend)
-
-**Prerequisites:**
-
--   Laragon (MySQL sudah berjalan)
--   Node.js 14+
-
-**Setup:**
-
-```bash
-# 1. Install backend dependencies
-cd backend
-npm install
-
-# 2. Setup database
-copy .env.example .env
-# Jalankan backend/database/schema.sql di phpMyAdmin
-
-# 3. Start backend server
-npm start
-
-# 4. Di terminal baru, start frontend
-cd ..
-python -m http.server 8000
-```
-
-**Akses:** http://localhost:8000
-
 📖 **[Baca Setup Guide Lengkap](docs/SETUP.md)** untuk instruksi detail!
 
 ### 🌐 Frontend Only (tanpa Backend)
@@ -62,69 +135,40 @@ Game tetap bisa berjalan dengan localStorage fallback:
 python -m http.server 8000
 ```
 
-Data akan tersimpan di browser localStorage.
+**Mode ini menggunakan localStorage untuk save/load**
 
-## 📁 Struktur Folder
+## 📁 Project Structure
 
 ```
 fusion-game/
-├── index.html              # Halaman utama game
-├── README.md               # Dokumentasi ini
+├── index.html              # Main HTML file
+├── README.md              # This file
+├── .gitignore             # Git ignore rules
 ├── css/
-│   ├── styles.css          # Main styling
-│   └── particles.css       # Particle animation styles
+│   ├── styles.css         # Main styles
+│   └── particles.css      # Particle animations
 ├── js/
-│   ├── game.js             # Game engine & logic
-│   ├── particles.js        # Interactive particle system
-│   └── api-service.js      # API integration layer
+│   ├── game.js           # Core game logic
+│   ├── particles.js      # Particle effects
+│   └── api-service.js    # Backend API service
 ├── data/
-│   ├── items.json          # Database item (54 items, 10 tiers)
-│   └── fusions.json        # Database kombinasi (147 recipes)
+│   ├── items.json        # Item definitions
+│   └── fusions.json      # Fusion recipes
 ├── assets/
-│   └── icons/              # Custom icons (optional)
-│       └── README.md       # Icon checklist & instructions
-├── docs/                   # Documentation files
-│   ├── CHANGELOG.md        # Version history & changes
-│   ├── CHANGELOG_V2.md     # V2 design changes
-│   ├── INTEGRATION-COMPLETE.md  # Backend integration docs
-│   ├── UPDATE_LOG.md       # Incremental updates
-│   └── SETUP.md            # Setup guide lengkap
-├── scripts/                # Utility scripts
-│   ├── setup-backend.bat   # Backend setup automation
-│   ├── start.bat           # Quick start script
-│   └── validate.js         # Data validation script
-└── backend/                # Node.js + MySQL backend
-    ├── package.json        # Dependencies
-    ├── .env.example        # Config template
-    ├── server.js           # Express server
-    ├── config/
-    │   └── database.js     # MySQL connection pool
-    ├── database/
-    │   └── schema.sql      # Database schema
-    └── routes/
-        └── saves.js        # API endpoints
+│   └── icons/            # Game icons
+├── docs/                 # Documentation
+│   ├── CHANGELOG.md      # Version history
+│   ├── SETUP.md          # Detailed setup guide
+│   └── ...
+├── scripts/              # Utility scripts
+│   ├── start.bat         # Windows quick start
+│   └── setup-backend.bat # Backend setup script
+└── backend/              # Node.js backend (optional)
+    ├── server.js         # Express server
+    ├── routes/           # API routes
+    ├── database/         # DB schema & config
+    └── package.json
 ```
-
-## 🎯 Cara Bermain
-
-### Controls Dasar
-
-1. **Pilih Item** dari Inventory (panel kiri)
-2. **Klik item** untuk spawn ke canvas
-3. **Drag item** ke atas item lain untuk fusion
-4. **Temukan Item Baru** dan lihat bertambah di Inventory!
-
-### Tombol Panel (Pojok Kanan Bawah)
-
--   💾 **Save** - Buka modal untuk menyimpan progress dengan nama custom
--   📂 **Load** - Buka modal untuk memuat progress yang tersimpan
--   🗑️ **Clear Canvas** - Hapus semua item di canvas area
--   🌙/☀️ **Theme Toggle** - Ganti antara dark/light mode
-
-### Keyboard Shortcuts
-
--   `Click` item di inventory - Spawn ke canvas
--   `Drag` item ke item lain - Fusion
 
 ### 💾 Sistem Save/Load
 
@@ -143,220 +187,104 @@ Game menggunakan **sistem manual save/load**:
 3. Masukkan nama save (contoh: "Progress 1", "Day 2")
 4. Klik tombol Save
 
-**📂 Untuk Load Progress:**
-
-1. Klik tombol 📂 Load
-2. Modal akan terbuka dengan daftar saves
-3. Pilih save yang ingin dimuat
-4. Klik tombol Load
-
-**Penyimpanan:**
-
--   Backend: MySQL database (jika backend aktif)
--   Fallback: localStorage browser
--   Data tersimpan: Discovered items, canvas items & posisi
-
-**Keuntungan Sistem Manual:**
-
--   ✅ Kontrol penuh kapan save
--   ✅ Multiple named saves (tidak overwrite)
--   ✅ Selalu mulai fresh untuk eksplorasi baru
--   ✅ Load kapan saja butuh progress lama
-
 ## 📊 Progression Path
 
 ```
-Tier 1: Partikel Dasar (5 items)
-  ⚛️ Proton, Electron, Neutron, Energy, Photon
-
-Tier 2: Atom (12 items)
-  💫 Nucleus, H, He, C, N, O, Ne, Na, Fe, Si, Cl, S
-
-Tier 3: Molekul (10 items)
-  💧 H₂O, CO₂, O₂, NH₃, CH₄, NaCl, H₂SO₄, Rock, Metal, Glass
-
-Tier 4: Biomolekul (6 items)
-  🍬 Glucose, Amino Acid, Lipid, Chlorophyll, Enzyme, ATP
-
-Tier 5: Organelles (7 items)
-  🧬 Protein, DNA, Cell Membrane, Mitochondria, Chloroplast, Ribosome, Nucleus (Cell)
-
-Tier 6: Sel (3 items)
-  🦠 Cell, Bacteria, Plant Cell
-
-Tier 7: Organisme (4 items)
-  🌿 Algae, Organism, Plant, Animal
-
-Tier 8: Complex Life (3 items)
-  👤 Human, Ecosystem, Consciousness
-
-Tier 9: Civilization (3 items)
-  🏛️ Civilization, Technology, Science
-
-Tier 10: Universe (1 item)
-  🌌 Universe
+Tier 1: Particles (5)   → Tier 2: Atoms (12)     → Tier 3: Molecules (10)
+Tier 4: Biomolecules (6) → Tier 5: Organelles (7) → Tier 6: Cells (3)
+Tier 7: Organisms (4)    → Tier 8: Complex Life (3) → Tier 9: Civilization (3)
+Tier 10: Universe (1)
 ```
 
-**Total: 54 Items, 147 Fusion Recipes**
-
-## ✨ Menambah Item Baru
-
-### 1. Tambahkan ke `data/items.json`:
-
-```json
-{
-    "id": "new_item",
-    "name": "New Item",
-    "icon": "assets/icons/new_item.png",
-    "iconFallback": "🆕",
-    "description": "Item description",
-    "tier": 4
-}
-```
-
-**Properties:**
-
--   `id`: Unique identifier (gunakan snake_case)
--   `name`: Nama yang ditampilkan
--   `icon`: Path ke icon PNG (assets/icons/{id}.png)
--   `iconFallback`: Emoji fallback jika file tidak ada
--   `description`: Deskripsi singkat
--   `tier`: Level kompleksitas (1-10)
-
-### 2. Tambahkan Icon:
-
-Letakkan file icon di folder `assets/icons/` dengan nama `{id}.png`
-
-Contoh: `assets/icons/new_item.png`
-
-**Rekomendasi Icon:**
-
--   Size: 128x128px atau 256x256px
--   Format: PNG dengan transparent background
--   Style: Flat design, minimalis
--   Sumber: [Flaticon.com](https://flaticon.com), [Noun Project](https://thenounproject.com), [Icons8](https://icons8.com)
-
-**Icon Fallback System:**
-
--   Game otomatis coba load file PNG
--   Jika tidak ada, tampilkan emoji dari `iconFallback`
--   Kamu bisa tambahkan icon bertahap tanpa break game
-
-## 🔬 Menambah Kombinasi Fusion
-
-Tambahkan ke `data/fusions.json`:
-
-```json
-{
-    "a": "glucose",
-    "b": "O2",
-    "result": "atp",
-    "description": "Cellular respiration produces ATP"
-}
-```
-
-**Properties:**
-
--   `a`: ID item pertama
--   `b`: ID item kedua
--   `result`: ID item hasil fusion
--   `description`: Penjelasan ilmiah (optional)
-
-**Note:**
-
--   Kombinasi otomatis bidirectional (A+B = B+A)
--   Pastikan `result` sudah ada di `items.json`
-
-## 🎨 Kustomisasi Theme
-
-Edit variabel di `css/styles.css`:
-
-```css
-:root {
-    --neon-blue: #38bdf8; /* Warna utama */
-    --neon-cyan: #06b6d4; /* Warna aksen */
-    --neon-purple: #a855f7; /* Warna result */
-    --neon-green: #10b981; /* Warna success */
-    --bg-dark: #0a0e1a; /* Background */
-    --sidebar-bg: rgba(15, 23, 42, 0.85); /* Panel color */
-}
-```
-
-**Toggle Theme:**
-
--   Klik button 🌙/☀️ di pojok kanan bawah
--   Dark theme: Science lab dengan neon colors
--   Light theme: Clean white dengan soft shadows
-
-## 🧪 Contoh Fusion Recipes
-
-| Item 1        | Item 2     | Result   |
-| ------------- | ---------- | -------- |
-| Proton        | Neutron    | Nucleus  |
-| Nucleus       | Electron   | Hydrogen |
-| H             | O          | Water    |
-| Water         | CO₂        | Glucose  |
-| Amino Acid    | Amino Acid | Protein  |
-| Cell Membrane | DNA        | Cell     |
-
-## 📝 Tips Pengembangan
-
-### Validasi Data
-
-Gunakan validation script untuk check consistency:
-
-```bash
-node validate.js
-```
-
-Output yang dicheck:
-
--   ✅ Starter items lengkap
--   ✅ Semua items reachable dari starters
--   ✅ Tidak ada duplicate fusions
--   ✅ Semua items punya icon path + fallback
-
-### Menambah Level Baru
-
-1. Buat tier baru (tier 11+) di items.json
-2. Tambahkan item dengan tier tersebut
-3. Buat fusion dari tier sebelumnya
-4. Jalankan `node validate.js` untuk check
-
-### Debug Mode
-
-Buka Console Browser (F12), lalu:
-
-```javascript
-// Lihat semua discovered items
-console.log(game.discoveredItems);
-
-// Unlock semua items
-game.items.forEach((item) => game.discoveredItems.add(item.id));
-game.renderInventory();
-
-// Reset progress (mulai dari awal)
-localStorage.clear();
-location.reload();
-
-// Load specific save by name
-game.loadSave('Progress 1');
-```
+**Total: 54 Items, 147+ Fusion Recipes**
 
 ## 🛠️ Tech Stack
 
--   **HTML5** - Struktur
--   **CSS3** - Styling & Animations
-    -   CSS Grid & Flexbox
-    -   CSS Variables untuk dual theme
-    -   Keyframe Animations (fusion, particles, notifications)
-    -   Backdrop Filter untuk glassmorphism
--   **Vanilla JavaScript (ES6+)** - Game Logic
-    -   Classes & Modules
-    -   Async/Await
-    -   Fetch API
-    -   LocalStorage API untuk save/load
-    -   Canvas 2D Context untuk particle system
+**Frontend:**
+- Vanilla JavaScript (ES6+)
+- HTML5 + CSS3
+- Canvas API (particle effects)
+
+**Backend (Optional):**
+- Node.js + Express
+- MySQL 8.0
+- CORS enabled
+
+**Storage:**
+- MySQL (backend mode)
+- localStorage (fallback)
+
+## 📚 Documentation
+
+- [`docs/SETUP.md`](docs/SETUP.md) - Detailed setup instructions
+- [`docs/CHANGELOG.md`](docs/CHANGELOG.md) - Version history & changes
+- [`data/items.json`](data/items.json) - Item definitions reference
+- [`data/fusions.json`](data/fusions.json) - Fusion recipes reference
+
+## 🎨 Customization
+
+### Adding New Items
+Edit [`data/items.json`](data/items.json):
+```json
+{
+  "id": "newitem",
+  "name": "New Item",
+  "icon": "🆕",
+  "tier": 1,
+  "description": "Description here"
+}
+```
+
+### Adding New Fusions
+Edit [`data/fusions.json`](data/fusions.json):
+```json
+{
+  "a": "item1",
+  "b": "item2",
+  "result": "newitem"
+}
+```
+
+## 🐛 Debug Mode
+
+Open browser console (F12) and type:
+```javascript
+// Show all discovered items
+console.log(game.discoveredItems);
+
+// Unlock all items (cheat)
+game.items.forEach(item => game.discoveredItems.add(item.id));
+game.renderInventory();
+
+// Reset progress
+localStorage.clear();
+location.reload();
+```
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 🙏 Acknowledgments
+
+- Inspired by [Infinite Craft](https://neal.fun/infinite-craft/) by Neal Agarwal
+- Science data references from educational resources
+- Built with ❤️ for education and fun
+
+---
+
+**⭐ Star this repo if you like it!**
+
     -   DOM Manipulation
 
 **No frameworks, no dependencies, pure vanilla!** 🍦

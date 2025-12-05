@@ -1,12 +1,26 @@
 # Dependencies
 node_modules/
+backend/node_modules/
 package-lock.json
 
 # Environment variables
 .env
+backend/.env
 
-# System files
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+backend/*.log
+
+# OS files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 desktop.ini
 
@@ -15,26 +29,31 @@ desktop.ini
 .idea/
 *.swp
 *.swo
-*~
+*.sublime-*
+*.code-workspace
 
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# PM2
+.pm2/
+backend/.pm2/
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
+# Database
+*.sql.backup
+*.db
 
-# Optional npm cache directory
-.npm
-
-# Optional eslint cache
-.eslintcache
-
-# Build outputs
+# Build/dist
 dist/
 build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# macOS
+**/.DS_Store
+
+# Windows
+**/Thumbs.db
+
+# Local storage data
+test-saves/
